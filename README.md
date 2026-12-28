@@ -1,64 +1,52 @@
-<div align="center">
-  <h1 align="center">Hi there, I'm Afnan Hassan! <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="28"></h1>
-  
-  <h3>🚀 Backend Developer | Network Security Enthusiast | Java Expert</h3>
-  
-  <p>
-    I specialize in building robust, low-level communication systems using <b>Socket Programming</b> and <b>Multithreading</b>. <br>
-    Currently exploring the world of <b>Full Stack Web Development</b>.
-  </p>
+# Afnan Hassan
 
-  <a href="https://www.linkedin.com/in/afnan-hassan-yousafzai">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin" alt="LinkedIn" />
-  </a>
-  <a href="mailto:afnanhassan2k5@gmail.com">
-    <img src="https://img.shields.io/badge/Email-Contact_Me-red?style=for-the-badge&logo=gmail" alt="Email" />
-  </a>
-</div>
+**Cybersecurity & AI/ML Engineering** · Abbottabad, Pakistan  
+Software Engineering at COMSATS University Islamabad, Abbottabad Campus
 
-<br/>
+I build developer tools and systems that work with local models, files and networks. Two questions guide my work. What data leaves the machine? What happens when a model, a file operation or a network connection fails?
 
-<div align="center">
-  <h3>🐍 My Contributions</h3>
-  <img src="https://raw.githubusercontent.com/Afnan-Hassan-Yousafzai/Afnan-Hassan-Yousafzai/output/github-contribution-grid-snake.svg?v=3&cache=0" alt="snake animation" />
-</div>
+[LinkedIn](https://www.linkedin.com/in/afnan-hassan-9245bb378) · [Email](mailto:afnanhassan2k5@gmail.com) · [Repositories](https://github.com/Afnan-Hassan-Yousafzai?tab=repositories)
 
-<hr/>
+## Selected work
 
-<div align="center"> 
-  <h2>🏆 Recent Highlight</h2>
-  <h3>🥇 1st Place Winner: Computer Networks & Security Competition</h3>
-  <p>Co-creator of <a href="https://github.com/Afnan-Hassan-Yousafzai/Distributed-Session-Oriented-Exchange-System"><b>VELLUM</b></a> — An intelligent, secure chat ecosystem powered by local AI and raw sockets.</p>
-</div>
+### [Synapse](https://github.com/Afnan-Hassan-Yousafzai/SideKick--Local-Copilot) · Local AI for VS Code
 
-<hr/>
+I built a VS Code extension that connects the editor to an Ollama-compatible model. It streams chat replies, offers inline completions and proposes diagnostic fixes. A named file change asks for confirmation before the extension writes it.
 
-<h2 align="center">🛠️ My Tech Stack</h2>
+**TypeScript · VS Code API · Ollama**  
+[Streaming parser](https://github.com/Afnan-Hassan-Yousafzai/SideKick--Local-Copilot/blob/main/src/chat.ts) · [Edit safeguards](https://github.com/Afnan-Hassan-Yousafzai/SideKick--Local-Copilot/blob/main/src/policy.ts) · [Tests](https://github.com/Afnan-Hassan-Yousafzai/SideKick--Local-Copilot/tree/main/tests)
 
-<div align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  
-  <br/><br/>
-  
-  <img src="https://img.shields.io/badge/JavaFX-FF0000?style=for-the-badge&logo=java&logoColor=white" />
-  <img src="https://img.shields.io/badge/Socket.IO-010101?style=for-the-badge&logo=socket.io&logoColor=white" />
-  <img src="https://img.shields.io/badge/Multithreading-000000?style=for-the-badge&logo=codio&logoColor=white" />
-  
-  <br/><br/>
-  
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
-  <img src="https://img.shields.io/badge/IntelliJ_IDEA-000000?style=for-the-badge&logo=intellij-idea&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ollama-black?style=for-the-badge&logo=ollama&logoColor=white" />
-</div>
+### [PULSE FS](https://github.com/Afnan-Hassan-Yousafzai/FUSE-UserSpace-File-System) · Filesystem engineering
 
-<br/>
+I built a userspace filesystem prototype to explore what happens between an editor saving a file and the operating system writing it to disk. A desktop dashboard exposes mount activity, vault state and a write-rate alert.
 
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Afnan-Hassan-Yousafzai&show_icons=true&theme=dark&hide_border=true&count_private=true&cache_seconds=0" height="150" alt="stats graph" />
-  
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Afnan-Hassan-Yousafzai&layout=compact&theme=dark&hide_border=true&v=1" height="150" alt="languages graph" />
-</div>
+**Python · FUSE · PyQt6 · AES-GCM**  
+[Architecture and trade-offs](https://github.com/Afnan-Hassan-Yousafzai/FUSE-UserSpace-File-System#limits-worth-testing) · [Filesystem callbacks](https://github.com/Afnan-Hassan-Yousafzai/FUSE-UserSpace-File-System/blob/main/src/crypt_fs.py)
+
+### [Vellum](https://github.com/Afnan-Hassan-Yousafzai/Vellum) · Local network messaging
+
+**First place, Computer Networks Competition 2025** · Socket programmer and backend lead
+
+Our team built a JavaFX messaging application with LAN discovery, separate chat and file connections, and a local AI assistant. My work focused on the socket layer and backend.
+
+**Java · TCP/UDP · JavaFX · MySQL**  
+[Server entry point](https://github.com/Afnan-Hassan-Yousafzai/Vellum/blob/Vellum/src/Network/Server.java) · [Team credits](https://github.com/Afnan-Hassan-Yousafzai/Vellum#team-and-usage)
+
+### [OMR Lab](https://github.com/Afnan-Hassan-Yousafzai/AI-Assignment-and-Project-Group) · Computer vision for paper quizzes
+
+Our team connected a Flutter quiz editor and scanner to a Python grading service. The pipeline reads QR answer keys, evaluates marked bubbles and returns an annotated sheet for review. Batch results can be exported to Excel.
+
+**Flutter · FastAPI · OpenCV · EasyOCR**  
+[Sample sheets](https://github.com/Afnan-Hassan-Yousafzai/AI-Assignment-and-Project-Group/tree/main/sample) · [Grading code](https://github.com/Afnan-Hassan-Yousafzai/AI-Assignment-and-Project-Group/blob/main/src/omr-server-files/main.py)
+
+## More projects
+
+| Project | What I explored |
+| --- | --- |
+| [FANI JARVIS](https://github.com/Afnan-Hassan-Yousafzai/FANI-JARVIS) | Connecting voice input, local inference and a Python plugin registry |
+| [Local Notes](https://github.com/Afnan-Hassan-Yousafzai/Notes-App) | Persisting editable objects on a device with Flutter and Hive |
+| [Task List](https://github.com/Afnan-Hassan-Yousafzai/To-Do-List-Application) | Keeping interactive list state consistent across restarts |
+
+## Contact
+
+I am interested in cybersecurity, AI/ML engineering and developer tools. For a project discussion or technical interview, reach me on [LinkedIn](https://www.linkedin.com/in/afnan-hassan-9245bb378) or by [email](mailto:afnanhassan2k5@gmail.com).
